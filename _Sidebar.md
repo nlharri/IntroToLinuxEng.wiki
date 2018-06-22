@@ -4,4 +4,4 @@
   * [Why is it worth learning linux?](https://github.com/nlharri/IntroToLinux/wiki/2.-Why-is-it-worth-learning-linux)
 * [Magyar (Hungarian)](https://github.com/nlharri/IntroToLinux/wiki/Home-(hu))
   * [A linux rövid története](https://github.com/nlharri/IntroToLinux/wiki/1.-A-linux-rovid-tortenete)
-  * [Why is it worth learning linux?](https://github.com/nlharri/IntroToLinux/wiki/2.-Miert-eri-meg-Linuxot-tanulni)
+  * [Miért éri meg Linuxot tanulni?](https://github.com/nlharri/IntroToLinux/wiki/2.-Miert-eri-meg-Linuxot-tanulni)
