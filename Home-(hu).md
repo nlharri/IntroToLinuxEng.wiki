@@ -1,0 +1,1 @@
+# Ez a Linux bevezető kurzus wiki oldala
