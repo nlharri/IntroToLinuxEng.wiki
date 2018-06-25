@@ -1,5 +1,2 @@
-* [Home - Kezdőlap](https://github.com/nlharri/IntroToLinux/wiki/Home)
-* [English](https://github.com/nlharri/IntroToLinux/wiki/Home-(en))
+* [Home](https://github.com/nlharri/IntroToLinuxEng/wiki/Home)
   * [History and Motivation](https://github.com/nlharri/IntroToLinux/wiki/1.-History-and-motivation)
-* [Magyar (Hungarian)](https://github.com/nlharri/IntroToLinux/wiki/Home-(hu))
-  * [A Linux története, motiváció](https://github.com/nlharri/IntroToLinux/wiki/1.-A-linux-tortenete-motivacio)
